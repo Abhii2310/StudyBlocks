@@ -120,6 +120,8 @@ For detailed API documentation and endpoints, refer to the [API Documentation](/
 ## Configuration
 
 1. Set up a MongoDB database and obtain the connection URL.
+> The backend reads `server/.env`. Copy `server/.env.example` to `server/.env` and fill in your own values.
+
 2. Create a `.env` file in the root directory with the following environment variables:
    ```
    MONGODB_URI=<your-mongodb-connection-url>
