@@ -1,1 +1,7 @@
 node_modules
+
+# local settings and secrets
+.env
+.env.*
+!.env.example
+!server/.env.test
